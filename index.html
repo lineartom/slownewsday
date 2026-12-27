@@ -111,24 +111,17 @@
     <h1>Slow News Day?</h1>
     <a href="about.html" class="about-link" aria-label="About">ⓘ</a>
   </div>
-  <p class="timestamp" data-timestamp="2026-12-27T19:25:36.657Z">Checked Sun, 27 Dec 2026 19:25:36 GMT</p>
+  <p class="timestamp" data-timestamp="2026-12-27T19:33:28.423Z">Checked Sun, 27 Dec 2026 19:33:28 GMT</p>
   <div id="content-a"><p class="nothing">There's nothing in the news you need to know today. Have a great day!</p></div>
   <div id="content-b" style="display:none"><p class="nothing">There's nothing in the news you need to know today. Have a great day!</p></div>
-  <div id="content-c" style="display:none"><div class="response">Israel killed Hezbollah's military chief of staff in a strike near Beirut, triggering retaliatory airstrikes in Lebanon and roadblocks that disrupted Beirut's airport.
+  <div id="content-c" style="display:none"><div class="response">Israel killed a senior Hezbollah military commander near Beirut and followed with further strikes in Lebanon, triggering Hezbollah demonstrations and raising regional tensions.
 
-Serbia held a presidential election to replace Aleksandar Vučić, whose party fell from power after years of protests intensified by a deadly factory explosion.
+The Democratic Republic of Congo's Ebola outbreak has surpassed 14,000 confirmed cases and more than 7,000 deaths since May.
 
-The Democratic Republic of Congo reported more than 14,000 confirmed Ebola cases and over 7,000 deaths since the outbreak began in May.
+Serbians voted for a new president following the ouster of longtime leader Aleksandar Vučić, marking a shift in the country's leadership.
 
-Ukraine struck targets inside Russia for the first time using entirely domestically built ballistic missiles, according to President Zelenskyy.</div></div>
-  <div id="content-d" style="display:none"><div class="response">Diplomatic efforts led by the United States to broker a Russia-Ukraine peace deal have intensified, with Zelensky warning of possible large-scale Russian attacks before New Year.
-
-An Ebola outbreak of the Bundibugyo strain in the Democratic Republic of Congo has surpassed 14,000 cases, with a clinic in Beni attacked during the response.
-
-A global measles resurgence continues to escalate, with Bangladesh reporting 1,498 deaths since March and other countries seeing rising case counts amid declining vaccination rates.
-
-Israel's government has committed to disarming or destroying Hamas within 18 months while facing violent domestic protests and pledging a firm response.</div></div>
-  <script>(function(){var m=localStorage.getItem('abMode')||'a';['a','b','c','d'].forEach(function(k){var el=document.getElementById('content-'+k);if(el)el.style.display=k===m?'':'none';});})();</script>
+A powerful nor'easter is set to bring heavy rain, flooding, and snow to the northeastern United States, disrupting post-holiday travel for millions.</div></div>
+  <script>(function(){var m=localStorage.getItem('abMode')||'a';['a','b','c'].forEach(function(k){var el=document.getElementById('content-'+k);if(el)el.style.display=k===m?'':'none';});})();</script>
   <script>
     const el = document.querySelector('.timestamp');
     const isoTime = el.getAttribute('data-timestamp');
@@ -157,8 +150,8 @@ Israel's government has committed to disarming or destroying Hamas within 18 mon
       }
     });
     (function() {
-      var _order = ['a', 'b', 'c', 'd'];
-      var _names = { a: 'Balanced', b: 'Quiet', c: 'Top-Four', d: 'Top-Four CLSTR' };
+      var _order = ['a', 'b', 'c'];
+      var _names = { a: 'Balanced', b: 'Quiet', c: 'Top-Four' };
       var _mode = localStorage.getItem('abMode') || 'a';
       function _setAB(mode) {
         _mode = mode;
@@ -172,7 +165,7 @@ Israel's government has committed to disarming or destroying Hamas within 18 mon
         el.textContent = label;
         el.style.cssText = 'position:fixed;inset:0;display:flex;align-items:center;' +
           'justify-content:center;font-size:min(7rem,16vw);font-weight:700;color:#ede8e0;' +
-          'text-align:center;' +
+          'white-space:nowrap;text-align:center;' +
           'background:rgba(0,0,0,0.45);z-index:9999;pointer-events:none;opacity:1;' +
           'transition:opacity 1.4s ease;';
         document.body.appendChild(el);
